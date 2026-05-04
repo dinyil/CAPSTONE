@@ -1,0 +1,62 @@
+============================================================
+  JAX LIGHTING INDUSTRIES — HR Analytics DSS
+  PAANO BUKSAN ANG SISTEMA  (How to Open the App)
+============================================================
+
+BAGO GAMITIN — I-install muna ito (once lang, hindi na ulit kelangan):
+-----------------------------------------------------------------------
+Option A: I-install ang Python (PINAKAMADALI)
+  1. Pumunta sa: https://www.python.org/downloads/
+  2. I-click ang "Download Python" (malaking yellow button)
+  3. I-install — IMPORTANTENG I-TICK ang:
+     [x] "Add Python to PATH"   <-- huwag kalimutan ito!
+  4. I-restart ang computer
+
+Option B: I-install ang Node.js
+  1. Pumunta sa: https://nodejs.org/
+  2. I-download ang LTS version
+  3. I-install (next, next, finish lang)
+  4. I-restart ang computer
+
+------------------------------------------------------------
+PAANO BUKSAN ANG APP (araw-araw na gagamitin):
+------------------------------------------------------------
+1. Buksan ang folder: CAPPSTONE
+2. Hanapin ang file na:  [START APP.bat]
+3. I-double click ito
+4. Lalabas ang black window (Command Prompt) — huwag isara ito!
+5. Awtomatikong magbubukas ang browser sa:
+   http://localhost:8080
+6. Mag-login gamit ang inyong HR account
+
+PARA ISARA:
+- I-close lang ang Command Prompt window (yung black window)
+- O pindutin ang Ctrl + C sa loob ng black window
+
+------------------------------------------------------------
+TROUBLESHOOTING:
+------------------------------------------------------------
+Q: "ERROR: Cannot start the server" ang lumabas?
+A: Hindi pa naka-install ang Python o Node.js.
+   Sundin ang mga steps sa itaas (BAGO GAMITIN section).
+
+Q: Hindi nagbubukas ang browser?
+A: Manually buksan ang browser at i-type sa address bar:
+   http://localhost:8080
+
+Q: "This site can't be reached" ang error sa browser?
+A: Siguraduhing nakabukas pa ang black Command Prompt window.
+   Huwag isara ito habang ginagamit ang app.
+
+Q: Mali ang login / hindi ma-access?
+A: Makipag-ugnayan sa IT Department o sa system admin.
+
+------------------------------------------------------------
+TECHNICAL INFO (para sa IT):
+------------------------------------------------------------
+- This is a static web application (HTML/CSS/JS)
+- Uses ES Modules — requires a local HTTP server (not file://)
+- Backend: Supabase (cloud) — internet connection required
+- Runs on port 8080 by default
+- Server priority: Python 3 > Python launcher > Node.js npx
+============================================================

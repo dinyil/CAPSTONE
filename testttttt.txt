@@ -1,0 +1,210 @@
+
+CHAPTER 3 - METHODOLOGY
+This chapter presents the research design and the methods used by the researcher
+in conducting the study. It includes a discussion on the research methods used, research
+instruments, data-gathering procedures, and statistical treatment of data.
+Research Method
+Algorithm
+System Design
+The researcher utilized Agile development which emphasized flexibility, collaboration,
+and rapid iteration to deliver high-quality results. Applying Agile development can have
+many benefits, including increased collaboration and communication, improved quality,
+increased flexibility, and increased client satisfaction.
+Figure 3.1: Agile Development
+(Author, 2020)
+11
+Planning
+Analysis
+In our data analysis process, we train and test our machine learning models to check
+how effectively they predict employees who might leave the company and how employ-
+ees might perform. For this, we first divide our data into a training dataset and a test-
+ing dataset. Our models learn from our training dataset, and we train them to perform
+classification-based tasks like attrition and regression-based tasks like performance pre-
+diction.
+For attrition prediction, we use classification models like Random Forest, XGBoost,
+and Logistic Regression, and we use Accuracy, Precision, Recall, and F1 Score to check
+how effectively our models perform in identifying employees who might leave the com-
+pany.
+For performance prediction, we use regression models like Random Forest Regressor
+and Gradient Boosting Regressor, and we use metrics like RMSE (Root Mean Squared
+Error) to check how effectively our models perform in predicting employee performance,
+and we choose the model with the minimum RMSE value, i.e., the most accurate one,
+and incorporate it into our decision support system.
+Design
+Theoretical Framework
+The three pillars of this study are the Machine Learning Classification and Regression
+approach, Decision Support System (DSS) Theory, and Predictive Analytics Theory. The
+theory of predictive analytics explains how the past can be used to predict the future and
+potential outcomes. When it comes to HR, a number of variables, such as an employee’s
+12
+demographics, the type of work they do, their job satisfaction, and their performance, can
+be examined to predict future developments.
+DSS Theory promotes the integration of analytical and rule-based models to aid decision-
+making. Rather than simply reporting on the company’s situation, a DSS provides a plat-
+form for decision-makers to gain valuable insights and strategically plan the company’s
+workforce and HR strategy. This study employs the DSS approach, combining predictive
+and prescriptive models.
+Finally, the study employs a machine learning classification and regression approach.
+Employees are classified based on their level of attrition risk using classification models
+such as Random Forest, XGBoost, and Logistic Regression. To forecast the future of the
+company based on employee performance,
+Conceptual Framework
+In this research, an Input-Process-Output (IPO) model will be employed to illustrate
+the process of converting raw HR data into useful insights. This will, in turn, aid organiza-
+tions in making better decisions.
+Input - In the first step of the process, detailed employee information will be collected
+through structured HR data. This data will include employee demographics, their roles,
+performance, and engagement data. This input will provide a complete picture of the em-
+ployees.
+Process - In this step, the framework will use an Analytical and Prescriptive Engine.
+In this step, the data will first undergo a process of curation, followed by the application
+of sophisticated machine learning algorithms like Random Forest, XGBoost, and Logistic
+13
+Regression. These algorithms will aid in predicting employee attrition as well as future
+performance.
+Output - In the final step of the framework, useful insights will be generated, which will
+aid organizations in making better decisions. The output will include predictions like de-
+termining the likelihood of employee attrition as Low, Medium, or High, predicting future
+performance scores, as well as suggesting personalized HR recommendations. These
+insights will be fed into a Decision Support Dashboard.
+Implementation
+The system we are creating is essentially a machine learning-based system, and the
+entire process follows the data gathering, data cleaning and shaping, creation of the pre-
+diction and recommendation components, and finally the visualization part. So, the first
+part is the data gathering, and we are using the IBM HR Analytics Employee Attrition data
+set, among other data, to input the system.
+Then comes the data cleaning and shaping part, where the data is cleaned, normal-
+ized, and features are encoded, and the data is split into the training and test sets. We
+then move on to the prediction part, where we train the data and are able to gauge the
+risk of employee attrition using classification models, and we are also using regression
+models to forecast the employee performance using the Random Forest Regressor and
+the Gradient Boosting Regressor.
+Then comes the recommendation part, where the rule-based system is created, and
+the predictions are analyzed and mapped to the recommendations. So, the recommen-
+dations are created, and the system is complete, ready to be presented to the end user
+in the visualization part.
+14
+Statistical Treatment of Data
+The statistical tools used in this study were selected to support the analysis of em-
+ployee attrition and performance across multiple business environments. Both descriptive
+statistics and machine learning techniques were utilized to interpret the collected data
+and generate meaningful insights.
+Population and Sampling
+The population of this study consists of employees from selected small and medium-
+sized businesses, including shops and service-oriented establishments managed under
+single or multiple business owners.
+Due to limited access to large-scale organizational data, the study employed a non-
+probability sampling method, specifically convenience sampling. Participants were se-
+lected based on accessibility and willingness to provide data. A total of approximately 25
+to 100 employees were included in the study.
+To enhance the dataset, data collection was conducted on a monthly basis, allowing
+multiple records per employee. This approach enabled the development of a time-series
+dataset suitable for predictive analytics. All data collected were anonymized using unique
+Employee IDs to ensure confidentiality and compliance with data privacy standards.
+Scaling Technique
+A 5-point Likert scale was used to measure employee perceptions on key factors in-
+fluencing attrition and performance, such as job satisfaction, work-life balance, career
+growth, recognition, and managerial relationship.
+The Likert scale allowed qualitative responses to be converted into numerical values,
+making them suitable for statistical computation and machine learning input.
+15
+Table 3.1: Likert Scale for Employee Response Measurement
+Scale Interpretation Description
+5 Strongly Agree Very High
+4 Agree High
+3 Neutral Moderate
+2 Disagree Low
+1 Strongly Disagree Very Low
+Descriptive Statistical Tools
+Descriptive statistics such as frequency, percentage, and mean were used to sum-
+marize employee data across different shops. These tools helped identify patterns in
+satisfaction levels, performance scores, and other engagement-related factors.
+Predictive Analytics
+A machine learning classification model was utilized to predict employee attrition. In-
+put variables included job satisfaction, work-life balance, overtime, career growth, recog-
+nition, managerial relationship, and performance score. The target variable was employee
+attrition, defined as whether an employee left within a specific period.
+Model performance was evaluated using accuracy, precision, recall, and F1-score to
+ensure reliability of predictions.
+Prescriptive Analysis
+Based on the results of the predictive model and observed data patterns, the system
+generated prescriptive recommendations aimed at reducing employee attrition. These
+include interventions such as workload adjustments, employee engagement initiatives,
+and career development opportunities.
+The integration of predictive and prescriptive analytics enables the system to support
+decision-making for business owners managing multiple shops or business units.
+16
+ANOVA
+ANOVA analysis will be carried out to determine if there are any significant differences
+in how each machine learning model we’ve developed performs in terms of predictive ac-
+curacy. For this, we will consider Accuracy, Precision, Recall, F1 Score, and RMSE as
+our response variables, and the models we’ve developed as our factors.
+In this analysis, we want to find out if there are any differences in how our models,
+namely Random Forest, XGBoost, and Logistic Regression, perform in terms of predict-
+ing employee attrition. Similarly, we can use this method to compare how regression
+models, namely Random Forest Regressor and Gradient Boosting Regressor, perform in
+terms of forecasting performance.
+We begin by assuming our null hypothesis, stating that there are no differences in how
+our models perform. Our alternative hypothesis states that there are differences, and one
+model performs better than the others. If our results yield a p-value less than 0.05, we
+reject our null hypothesis, stating that indeed there are differences in how our models
+perform.
+The results obtained from our ANOVA analysis will help us determine which machine
+learning model we can use in our final decision support system, which performs the best.
+Data Gathering
+The data set will be based on HR Analytics data, specifically IBM HR Analytics Em-
+ployee Attrition data set. It contains information like demographics, roles, performance,
+satisfaction, and whether they have left the company.
+17
+The process begins with downloading the data set from a reliable source. Once this
+is done, we will proceed to check for missing information, duplicate information, and in-
+consistent information in the data set. Cleaning the data set involves removing missing
+information, encoding, and normalization.
+Then, we will split the data set into a set for training and another for testing, in an ap-
+propriate ratio. The data set for testing will be used to check how effectively the machine
+learning models predict and forecast.
+Next, we will insert the data set into the machine learning models to predict attrition
+and forecast performance.
+Research Ethics
+The research follows ethical principles in handling data, privacy, and the use of AI.
+The data used in this research is publicly available and does not contain any information
+related to employees, ensuring that no such data is revealed during the development and
+testing phases of the system.
+The use of data will be restricted to academic and research purposes, and due credit
+and acknowledgment will be given to all data and related resources used in the research.
+The system does not aim to replace human intelligence in HR decisions and will be
+developed to assist HR in making decisions.
+In terms of avoiding biases, different models of machine learning will be tested, and re-
+sults will be validated using standard metrics, ensuring fairness and accuracy in predicting
+employee attrition.
+18
+BIBLIOGRAPHY
+Peer-Reviewed Journal Articles
+Akasheh, M. A., Malik, E. F., Hujran, O., & Zaki, N. (2024). A decade of research on ma-
+chine learning techniques for predicting employee turnover: A systematic literature review.
+Expert Systems with Applications, 238, 121794. https://doi.org/10.1016/j.eswa.2023.121794
+Alqahtani, H., Almagrabi, H., & Alharbi, A. (2024). Employee attrition prediction using
+machine learning models: A review paper. International Journal of Artificial Intelligence &
+Applications, 15(2), 23–49. https://aircconline.com/ijaia/V15N2/15224ijaia02.pdf
+Conference Papers
+George, S., Lakshmi, K. A., & Thomas, K. T. (2022). Predicting employee attrition using
+machine learning algorithms. 2022 4th International Conference on Advances in Comput-
+ing, Communication Control and Networking (ICAC3N), 700–705.
+https://doi.org/10.1109/ICAC3N56670.2022.10074131
+Al-Alawi, A. I., & Ghanem, Y. A. (2024). Predicting employee attrition using machine
+learning: A systematic literature review. 2024 ASU International Conference in Emerging
+Technologies for Sustainability and Intelligent Systems (ICETSIS), 526–530.
+https://doi.org/10.1109/ICETSIS61505.2024.10459451
+Pachghare, A. V., Deshmukh, S., & Salunkhe, S. (2024). Employee churn prediction
+using machine learning techniques: A systematic review. 2024 International Conference
+on Data Science and Network Security (ICDSNS), 1–6.
+https://doi.org/10.1109/ICDSNS62112.2024.10691112
+19
+Al-Shammari, M., & Ghanem, Y. A. (2024). Machine learning for predicting employee at-
+trition: A bibliometric analysis. 2024 International Conference on Decision Aid Sciences
+and Applications (DASA), 1–9.
+https://doi.org/10.1109/DASA63652.2024.10836251
+Renuja, S., & Asanka, P. P. G. D. (2025). A systematic literature review on understanding
+and predicting employee turnover in the IT sector. 2025 International Conference on
+Advances in Technology and Computing (ICATC), 1–6.
+https://doi.org/10.1109/ICATC68823.2025.11407593
